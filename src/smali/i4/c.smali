@@ -391,13 +391,24 @@
 
     invoke-static {v2, p2}, La0/h0;->g(Lh7/a;La0/g;)V
 
-    if-eqz p0, :cond_f
+    invoke-static {p0}, Lapp/arifnurrohim/appsleep/theme/ThemeManager;->getColors(Z)Ljava/lang/Object;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_theme_default
+
+    check-cast v1, Lw/s;
+
+    goto :goto_8
+
+    :cond_theme_default
+    if-eqz p0, :cond_theme_light
 
     sget-object v1, Li4/c;->a:Lw/s;
 
     goto :goto_8
 
-    :cond_f
+    :cond_theme_light
     sget-object v1, Li4/c;->b:Lw/s;
 
     .line 10

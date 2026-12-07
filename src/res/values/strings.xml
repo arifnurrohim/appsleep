@@ -142,6 +142,14 @@ If you are using Shizuku in "<b>wireless debugging</b> mode, please remember to 
     <string name="s6">Allow Ad to create a calendar event?</string>
     <string name="s7">Test Ad</string>
     <string name="selected">Selected</string>
+    <string name="about_catppuccin">Theme palette by Catppuccin</string>
+    <string name="settings_accent">Accent color</string>
+    <string name="settings_card_ui">Card UI</string>
+    <string name="settings_card_ui_details">Show app lists as rounded cards</string>
+    <string name="settings_catppuccin">Catppuccin flavor</string>
+    <string name="search_apps">Search apps</string>
+    <string name="search_hint">Type an app name</string>
+    <string name="search_clear">Clear</string>
     <string name="settings_appearance">Appearance</string>
     <string name="settings_automatic_force_stop">Automatic force stop</string>
     <string name="settings_automatic_force_stop_details">Force stop apps automatically</string>

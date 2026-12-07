@@ -4,7 +4,7 @@
 
 
 # static fields
-.field public static final a:J
+.field public static a:J
 
 .field public static final b:J
 
@@ -12,7 +12,7 @@
 
 .field public static final d:J
 
-.field public static final e:J
+.field public static e:J
 
 .field public static final synthetic f:I
 

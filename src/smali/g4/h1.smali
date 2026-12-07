@@ -224,6 +224,41 @@
 
     move-result-object v5
 
+    invoke-static {}, Lapp/arifnurrohim/appsleep/theme/ThemeManager;->isCardUi()Z
+
+    move-result v6
+
+    if-eqz v6, :theme_card_plain_h1
+
+    sget-object v6, Lw/t;->a:La0/n2;
+
+    invoke-interface {v13, v6}, La0/g;->k(La0/w;)Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, Lw/s;
+
+    invoke-static {v6}, Li4/a;->c(Lw/s;)J
+
+    move-result-wide v8
+
+    const/high16 v6, 0x41c00000    # 24.0f
+
+    invoke-static {v6}, Lt/f;->a(F)Lt/e;
+
+    move-result-object v7
+
+    invoke-static {v5, v8, v9, v7}, Li/d;->d(Ll0/j;JLq0/n0;)Ll0/j;
+
+    move-result-object v5
+
+    const/high16 v6, 0x41800000    # 16.0f
+
+    invoke-static {v5, v6}, Landroidx/compose/ui/platform/u;->D(Ll0/j;F)Ll0/j;
+
+    move-result-object v5
+
+    :theme_card_plain_h1
     .line 2
     iget v3, v2, Lg4/m;->a:I
 

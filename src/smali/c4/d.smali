@@ -402,11 +402,7 @@
 
     new-array v5, v5, [Lq0/u;
 
-    const-wide v6, 0xff006955L
-
-    invoke-static {v6, v7}, Lr2/a;->d(J)J
-
-    move-result-wide v6
+    sget-wide v6, Li4/a;->a:J
 
     .line 23
     new-instance v8, Lq0/u;
@@ -417,14 +413,9 @@
 
     aput-object v8, v5, v6
 
-    const-wide v6, 0xff009655L
+    sget-wide v6, Li4/a;->e:J
 
-    .line 24
-    invoke-static {v6, v7}, Lr2/a;->d(J)J
-
-    move-result-wide v6
-
-    .line 25
+    .line 23
     new-instance v8, Lq0/u;
 
     invoke-direct {v8, v6, v7}, Lq0/u;-><init>(J)V
@@ -433,14 +424,9 @@
 
     aput-object v8, v5, v6
 
-    const-wide v6, 0xff4db68cL
+    sget-wide v6, Li4/a;->a:J
 
-    .line 26
-    invoke-static {v6, v7}, Lr2/a;->d(J)J
-
-    move-result-wide v6
-
-    .line 27
+    .line 23
     new-instance v8, Lq0/u;
 
     invoke-direct {v8, v6, v7}, Lq0/u;-><init>(J)V

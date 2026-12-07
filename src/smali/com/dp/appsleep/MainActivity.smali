@@ -85,6 +85,10 @@
 
     invoke-super {p0, p1}, Landroidx/activity/ComponentActivity;->onCreate(Landroid/os/Bundle;)V
 
+    invoke-static {p0}, Lapp/arifnurrohim/appsleep/theme/ThemeManager;->attach(Landroid/app/Activity;)V
+
+    invoke-static {p0}, Lapp/arifnurrohim/appsleep/theme/SearchManager;->attach(Landroid/app/Activity;)V
+
     .line 1
     sget p1, Landroid/os/Build$VERSION;->SDK_INT:I
 

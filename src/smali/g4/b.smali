@@ -53,7 +53,7 @@
 
     check-cast v2, Lcom/dp/appsleep/view/model/AboutViewModel;
 
-    const/4 v3, 0x6
+    const/4 v3, 0x7
 
     new-array v3, v3, [Lg4/a;
 
@@ -148,6 +148,24 @@
     new-instance v8, Lapp/arifnurrohim/appsleep/about/AboutLinkHandler;
 
     const-string v9, "https://arifnurrohim.my.id"
+
+    invoke-direct {v8, v9}, Lapp/arifnurrohim/appsleep/about/AboutLinkHandler;-><init>(Ljava/lang/String;)V
+
+    invoke-direct {v4, v6, v7, v8}, Lg4/a;-><init>(IILh7/a;)V
+
+    aput-object v4, v3, v2
+
+    const/4 v2, 0x6
+
+    new-instance v4, Lg4/a;
+
+    const v6, 0x7f080029
+
+    const v7, 0x7f0e00c3
+
+    new-instance v8, Lapp/arifnurrohim/appsleep/about/AboutLinkHandler;
+
+    const-string v9, "https://catppuccin.com"
 
     invoke-direct {v8, v9}, Lapp/arifnurrohim/appsleep/about/AboutLinkHandler;-><init>(Ljava/lang/String;)V
 

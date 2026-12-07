@@ -214,10 +214,48 @@
     :goto_4
     invoke-interface {v15}, La0/g;->F()V
 
+    invoke-static {}, Lapp/arifnurrohim/appsleep/theme/ThemeManager;->isCardUi()Z
+
+    move-result v6
+
+    if-eqz v6, :theme_card_plain_f2
+
+    sget-object v6, Lw/t;->a:La0/n2;
+
+    invoke-interface {v15, v6}, La0/g;->k(La0/w;)Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, Lw/s;
+
+    invoke-static {v6}, Li4/a;->c(Lw/s;)J
+
+    move-result-wide v4
+
+    const/high16 v6, 0x41c00000    # 24.0f
+
+    invoke-static {v6}, Lt/f;->a(F)Lt/e;
+
+    move-result-object v7
+
+    invoke-static {v3, v4, v5, v7}, Li/d;->d(Ll0/j;JLq0/n0;)Ll0/j;
+
+    move-result-object v3
+
+    const/high16 v6, 0x41800000    # 16.0f
+
+    invoke-static {v3, v6}, Landroidx/compose/ui/platform/u;->D(Ll0/j;F)Ll0/j;
+
+    move-result-object v3
+
+    goto :theme_card_ready_f2
+
+    :theme_card_plain_f2
     invoke-static {v3, v4, v5}, Li/d;->e(Ll0/j;J)Ll0/j;
 
     move-result-object v3
 
+    :theme_card_ready_f2
     invoke-static {v3}, Lo/j1;->g(Ll0/j;)Ll0/j;
 
     move-result-object v3

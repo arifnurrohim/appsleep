@@ -4,6 +4,8 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 BUILD="$ROOT/build"
 
+rm -rf "$ROOT/src/build"
+
 if [ -f "$ROOT/env" ]; then
     set -a
     . "$ROOT/env"

@@ -11,6 +11,8 @@
     <public type="array" name="history_pages" id="0x7f030001" />
     <public type="array" name="settings_fs_modes" id="0x7f030002" />
     <public type="array" name="settings_themes" id="0x7f030003" />
+    <public type="array" name="catppuccin_flavors" id="0x7f030004" />
+    <public type="array" name="catppuccin_accents" id="0x7f030005" />
     <public type="attr" name="action" id="0x7f040000" />
     <public type="attr" name="adSize" id="0x7f040001" />
     <public type="attr" name="adSizes" id="0x7f040002" />
@@ -565,6 +567,14 @@
     <public type="string" name="whitelist_information" id="0x7f0e00ba" />
     <public type="string" name="whitelist_information_details" id="0x7f0e00bb" />
     <public type="string" name="whitelist_select_an_app" id="0x7f0e00bc" />
+    <public type="string" name="about_catppuccin" id="0x7f0e00c3" />
+    <public type="string" name="settings_accent" id="0x7f0e00c4" />
+    <public type="string" name="settings_card_ui" id="0x7f0e00c5" />
+    <public type="string" name="settings_card_ui_details" id="0x7f0e00c6" />
+    <public type="string" name="settings_catppuccin" id="0x7f0e00c7" />
+    <public type="string" name="search_apps" id="0x7f0e00c8" />
+    <public type="string" name="search_hint" id="0x7f0e00c9" />
+    <public type="string" name="search_clear" id="0x7f0e00ca" />
     <public type="style" name="Base.Theme.SplashScreen" id="0x7f0f0000" />
     <public type="style" name="Base.Theme.SplashScreen.DayNight" id="0x7f0f0001" />
     <public type="style" name="Base.Theme.SplashScreen.Light" id="0x7f0f0002" />

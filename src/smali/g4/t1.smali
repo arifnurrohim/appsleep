@@ -115,10 +115,8 @@
 
     move-result-object v6
 
-    .line 1
     iget-object v7, v1, Lcom/dp/appsleep/view/model/MainViewModel;->j:La0/c1;
 
-    .line 2
     invoke-virtual {v7}, La0/e2;->getValue()Ljava/lang/Object;
 
     move-result-object v7
@@ -137,7 +135,123 @@
 
     invoke-direct {v4, v5, v6, v7, v8}, Lg4/s1;-><init>(ILjava/lang/String;Ljava/lang/String;Lh7/a;)V
 
-    invoke-static {v4}, Landroidx/compose/ui/platform/e0;->s(Ljava/lang/Object;)Ljava/util/List;
+    new-instance v5, Lg4/s1;
+
+    const v6, 0x7f08004f
+
+    const v7, 0x7f0e00c7
+
+    invoke-static {v7, v2}, Lg/a;->E(ILa0/g;)Ljava/lang/String;
+
+    move-result-object v7
+
+    const v8, 0x7f030004
+
+    invoke-static {v8, v2}, Lg/a;->D(ILa0/g;)[Ljava/lang/String;
+
+    move-result-object v8
+
+    invoke-static {}, Lapp/arifnurrohim/appsleep/theme/ThemeManager;->getFlavor()I
+
+    move-result v9
+
+    aget-object v8, v8, v9
+
+    new-instance v9, Lg4/ThemeClick;
+
+    const/4 v10, 0x0
+
+    invoke-direct {v9, v10}, Lg4/ThemeClick;-><init>(I)V
+
+    invoke-direct {v5, v6, v7, v8, v9}, Lg4/s1;-><init>(ILjava/lang/String;Ljava/lang/String;Lh7/a;)V
+
+    new-instance v6, Lg4/s1;
+
+    const v7, 0x7f08004f
+
+    const v8, 0x7f0e00c4
+
+    invoke-static {v8, v2}, Lg/a;->E(ILa0/g;)Ljava/lang/String;
+
+    move-result-object v8
+
+    const v9, 0x7f030005
+
+    invoke-static {v9, v2}, Lg/a;->D(ILa0/g;)[Ljava/lang/String;
+
+    move-result-object v9
+
+    invoke-static {}, Lapp/arifnurrohim/appsleep/theme/ThemeManager;->getAccent()I
+
+    move-result v10
+
+    aget-object v9, v9, v10
+
+    new-instance v10, Lg4/ThemeClick;
+
+    const/4 v11, 0x1
+
+    invoke-direct {v10, v11}, Lg4/ThemeClick;-><init>(I)V
+
+    invoke-direct {v6, v7, v8, v9, v10}, Lg4/s1;-><init>(ILjava/lang/String;Ljava/lang/String;Lh7/a;)V
+
+    new-instance v7, Lg4/s1;
+
+    const v8, 0x7f08004f
+
+    const v9, 0x7f0e00c5
+
+    invoke-static {v9, v2}, Lg/a;->E(ILa0/g;)Ljava/lang/String;
+
+    move-result-object v9
+
+    invoke-static {}, Lapp/arifnurrohim/appsleep/theme/ThemeManager;->isCardUi()Z
+
+    move-result v10
+
+    if-eqz v10, :theme_card_off
+
+    const v10, 0x7f0e005a
+
+    goto :theme_card_summary
+
+    :theme_card_off
+    const v10, 0x7f0e0052
+
+    :theme_card_summary
+    invoke-static {v10, v2}, Lg/a;->E(ILa0/g;)Ljava/lang/String;
+
+    move-result-object v10
+
+    new-instance v11, Lg4/ThemeClick;
+
+    const/4 v12, 0x2
+
+    invoke-direct {v11, v12}, Lg4/ThemeClick;-><init>(I)V
+
+    invoke-direct {v7, v8, v9, v10, v11}, Lg4/s1;-><init>(ILjava/lang/String;Ljava/lang/String;Lh7/a;)V
+
+    const/4 v8, 0x4
+
+    new-array v8, v8, [Lg4/s1;
+
+    const/4 v9, 0x0
+
+    aput-object v4, v8, v9
+
+    const/4 v9, 0x1
+
+    aput-object v5, v8, v9
+
+    const/4 v9, 0x2
+
+    aput-object v6, v8, v9
+
+    const/4 v9, 0x3
+
+    aput-object v7, v8, v9
+
+    invoke-static {v8}, Landroidx/compose/ui/platform/e0;->t([Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object v4
 

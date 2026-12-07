@@ -85,6 +85,14 @@
 
     invoke-interface {v1, v2}, La0/g;->h(I)V
 
+    sget-object v2, Lg4/SearchButton;->p:La0/x0;
+
+    invoke-interface {v2}, La0/x0;->getValue()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/lang/String;
+
     sget-object v2, Ll0/j$a;->o:Ll0/j$a;
 
     invoke-static {v2}, Lo/j1;->f(Ll0/j;)Ll0/j;

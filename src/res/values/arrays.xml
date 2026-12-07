@@ -18,4 +18,27 @@
         <item>Light</item>
         <item>System default</item>
     </string-array>
+    <string-array name="catppuccin_flavors">
+        <item>Default</item>
+        <item>Latte</item>
+        <item>Frappé</item>
+        <item>Macchiato</item>
+        <item>Mocha</item>
+    </string-array>
+    <string-array name="catppuccin_accents">
+        <item>Rosewater</item>
+        <item>Flamingo</item>
+        <item>Pink</item>
+        <item>Mauve</item>
+        <item>Red</item>
+        <item>Maroon</item>
+        <item>Peach</item>
+        <item>Yellow</item>
+        <item>Green</item>
+        <item>Teal</item>
+        <item>Sky</item>
+        <item>Sapphire</item>
+        <item>Blue</item>
+        <item>Lavender</item>
+    </string-array>
 </resources>
