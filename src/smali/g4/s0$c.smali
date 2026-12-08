@@ -1422,21 +1422,9 @@
 
     check-cast v3, [Ljava/lang/Integer;
 
-    invoke-static {v0}, Ld3/c;->b(La0/g;)Lw/s;
+    sget-wide v4, Li4/a;->a:J
 
-    move-result-object v1
-
-    invoke-virtual {v1}, Lw/s;->h()J
-
-    move-result-wide v4
-
-    invoke-static {v0}, Ld3/c;->b(La0/g;)Lw/s;
-
-    move-result-object v1
-
-    invoke-virtual {v1}, Lw/s;->h()J
-
-    move-result-wide v6
+    move-wide v6, v4
 
     const v1, 0x3f19999a    # 0.6f
 
