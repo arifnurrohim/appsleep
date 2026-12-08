@@ -2,6 +2,22 @@
 
 All notable changes to this personal AppSleep fork are documented here.
 
+## [1.5] - 2026-12-08
+
+### Added
+
+- Catppuccin flavor and accent theme options.
+- Accent-tinted drawer selection, home ring, and history chart.
+
+### Changed
+
+- Replaced the search dialog with an inline search field on the Running apps and Add to whitelist screens.
+- Search text is persisted and the field has a clear button.
+
+### Fixed
+
+- Home history line chart now follows the selected accent color.
+
 ## [1.4] - 2026-11-22
 
 ### Changed

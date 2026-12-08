@@ -12,8 +12,8 @@ packageInfo:
   forcedPackageId: 127
   renameManifestPackage: app.arifnurrohim.appsleep
 versionInfo:
-  versionCode: 10400
-  versionName: 1.4
+  versionCode: 10500
+  versionName: 1.5
 resourcesAreCompressed: false
 sharedLibrary: false
 sparseResources: false

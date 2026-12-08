@@ -522,7 +522,7 @@
 
     const-wide/16 v49, 0x0
 
-    const-string v36, "Version: 1.4"
+    const-string v36, "Version: 1.5"
 
     move-object/from16 v56, v1
 
